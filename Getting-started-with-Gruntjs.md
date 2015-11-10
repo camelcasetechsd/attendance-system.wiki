@@ -1,4 +1,3 @@
-# Getting started with Gruntjs
 ## Gruntjs will be self-contained inside project only
 
 ### Ensure that your npm is up-to-date
